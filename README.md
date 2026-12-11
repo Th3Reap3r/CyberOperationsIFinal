@@ -4,7 +4,7 @@ This holds the instructions for setting up the demo environment for my Cyber Ope
 Step 1:\
   Setup a new kali virtual machine in the hypervisor of your choice.\
 \
-Step 2:\
+Step 2:
 
   Remove all sudo permissions for your user account:\
     1) sudo su\

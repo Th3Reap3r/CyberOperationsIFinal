@@ -1,5 +1,5 @@
 # CyberOperationsIFinal
-This holds the instructions for setting up the demo environment for my Cyber Operations I final. I wanted to include the OVA, but it is significantly too large.\
+This holds the instructions for setting up the demo environment for my Cyber Operations I final. I wanted to include the OVA, but it is significantly too large.
 
 Step 1:\
   Setup a new kali virtual machine in the hypervisor of your choice.\
